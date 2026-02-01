@@ -1,0 +1,13 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist/berry-fun-angular/browser",
+  "devCommand": "npm run dev:frontend",
+  "installCommand": "npm install --legacy-peer-deps",
+  "framework": "angular",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
